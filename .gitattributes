@@ -1,0 +1,3 @@
+# Ensure Husky shell scripts use LF endings on Windows
+.husky/* text eol=lf
+
